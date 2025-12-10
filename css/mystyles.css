@@ -1,0 +1,117 @@
+
+body.scratch-page {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgba(135, 207, 235, 0.664);
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    position: relative;
+}
+.scratch-page header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding-top: 60px;
+}
+.scratch-page h1 {
+    font-size: 3rem;
+    color: #1a237e;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Override Comic Sans */
+}
+.scratch-page h2 {
+    font-size: 1.8rem;
+    color: #555;
+    margin-top: 10px;
+    font-weight: 400;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.goat-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 12px 24px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: background 0.3s;
+    z-index: 100;
+    font-family: sans-serif;
+}
+.goat-btn:hover { background-color: #b71c1c; }
+.home-btn {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    padding: 12px 24px;
+    background-color: black; 
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: background 0.3s;
+    z-index: 100;
+    font-family: sans-serif;
+}
+.home-btn:hover { background-color: #2195cb; color: white; }
+.comparison-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+.player-card {
+    background-color: white;
+    width: 45%;
+    min-width: 300px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    box-sizing: border-box;
+}
+.player-card h3 {
+    text-align: center;
+    font-size: 2rem;
+    color: #1a237e;
+    margin-top: 0;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 15px;
+}
+.player-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.scratch-page ul { padding-left: 20px; }
+.scratch-page li { margin-bottom: 8px; line-height: 1.6; }
+.media-section {
+    text-align: center;
+    margin-top: 60px;
+    padding-top: 40px;
+    border-top: 1px solid #ddd;
+}
+.media-section h1 { margin-bottom: 30px; font-size: 2.5rem; }
+.tableauPlaceholder { margin: 0 auto 50px auto; }
+.video-container { display: flex; justify-content: center; margin-bottom: 50px; }
+.back-to-top {
+    display: inline-block;
+    margin-top: 40px;      
+    margin-bottom: 60px;   
+    text-decoration: none;
+    background-color: #0d1241;
+    color: white;              
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    border: none;   
+}
